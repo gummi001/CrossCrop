@@ -1,0 +1,7 @@
+# Python 3.9 to 3.12; reference/ was made with Python 3.9.6
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.6.1
+pycocotools==2.0.7
+huggingface_hub>=0.25

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+data/
+weights/
+outputs/
+.built_by_make_github_repo

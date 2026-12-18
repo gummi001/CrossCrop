@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l @{\hspace{5pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Mask R-CNN}} & \multicolumn{3}{c}{\textbf{CMRCNN}} & \multicolumn{3}{c}{\textbf{YOLO26x-Seg}} & \multicolumn{3}{c}{\textbf{RF-DETR-Seg}} & \multicolumn{3}{c}{\textbf{SAM~3}} & \multicolumn{3}{c}{\textbf{\begin{tabular}[b]{@{}c@{}}G-DINO+\\SAM~2.1\end{tabular}}} & \multicolumn{3}{c}{\textbf{\textit{\begin{tabular}[b]{@{}c@{}}GTbox+\\SAM~2.1\end{tabular}}}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(lr){14-16}\cmidrule(lr){17-19}\cmidrule(lr){20-22}
+\textbf{Dataset} & 0.30 & 0.50 & 0.70 & 0.30 & 0.50 & 0.70 & 0.30 & 0.50 & 0.70 & 0.30 & 0.50 & 0.70 & 0.30 & 0.50 & 0.70 & 0.30 & 0.50 & 0.70 & 0.30 & 0.50 & 0.70 \\
+\midrule
+\multicolumn{22}{@{}l}{\colorbox{srcgray}{\textit{In-domain (maize)}}} \\
+IS-Train$^{\dagger}$ & 1.00 & 1.00 & 0.99 & 0.96 & 0.96 & 0.94 & 0.89 & 0.89 & 0.86 & 0.98 & 0.98 & 0.98 & 0.95 & 0.95 & 0.92 & 0.99 & 0.99 & 0.96 & \textit{1.00} & \textit{1.00} & \textit{1.00} \\
+IS-Valid & 0.97 & 0.97 & 0.94 & 0.97 & 0.97 & 0.95 & 0.89 & 0.89 & 0.85 & 0.98 & 0.98 & 0.96 & 0.95 & 0.95 & 0.92 & 0.97 & 0.97 & 0.95 & \textit{1.00} & \textit{1.00} & \textit{1.00} \\
+IS-Test-2024 & 0.95 & 0.95 & 0.91 & 0.96 & 0.96 & 0.93 & 0.89 & 0.88 & 0.84 & 0.97 & 0.97 & 0.96 & 0.95 & 0.95 & 0.92 & 0.96 & 0.96 & 0.94 & \textit{1.00} & \textit{1.00} & \textit{1.00} \\
+IS-Test-2026 & 0.93 & 0.93 & 0.81 & 0.94 & 0.94 & 0.86 & 0.87 & 0.87 & 0.57 & 0.94 & 0.94 & 0.84 & 0.91 & 0.91 & 0.82 & 0.93 & 0.93 & 0.87 & \textit{1.00} & \textit{1.00} & \textit{0.99} \\
+\multicolumn{22}{@{}l}{\colorbox{heldblue}{\textit{Cross-crop}}} \\
+T-ICSHB & 0.20 & 0.16 & 0.11 & 0.00 & 0.00 & 0.00 & 0.10 & 0.06 & 0.02 & 0.69 & 0.69 & 0.69 & 0.82 & 0.80 & 0.65 & 0.62 & 0.61 & 0.60 & \textit{1.00} & \textit{1.00} & \textit{0.99} \\
+T-ICLSB & 0.47 & 0.47 & 0.42 & 1.00 & 1.00 & 1.00 & 0.95 & 0.94 & 0.57 & 0.87 & 0.78 & 0.09 & 0.89 & 0.88 & 0.79 & 0.71 & 0.71 & 0.59 & \textit{1.00} & \textit{1.00} & \textit{0.99} \\
+T-DCSTW & 0.79 & 0.71 & 0.39 & 1.00 & 1.00 & 0.81 & 0.77 & 0.75 & 0.46 & 0.93 & 0.93 & 0.81 & 0.84 & 0.82 & 0.70 & 0.87 & 0.87 & 0.83 & \textit{1.00} & \textit{1.00} & \textit{1.00} \\
+T-DFDW400 & 0.84 & 0.78 & 0.42 & 1.00 & 0.99 & 0.71 & 0.97 & 0.95 & 0.63 & 0.97 & 0.90 & 0.53 & 0.99 & 0.98 & 0.85 & 0.98 & 0.97 & 0.85 & \textit{1.00} & \textit{1.00} & \textit{0.96} \\
+T-ICSHP & 0.76 & 0.71 & 0.42 & 0.97 & 0.97 & 0.50 & 0.86 & 0.68 & 0.36 & 0.96 & 0.94 & 0.71 & 0.91 & 0.90 & 0.77 & 0.88 & 0.86 & 0.76 & \textit{1.00} & \textit{1.00} & \textit{1.00} \\
+T-DSSS400 & 0.74 & 0.66 & 0.32 & 0.96 & 0.90 & 0.51 & 0.94 & 0.85 & 0.45 & 0.88 & 0.72 & 0.30 & 0.87 & 0.69 & 0.24 & 0.78 & 0.56 & 0.15 & \textit{1.00} & \textit{0.99} & \textit{0.67} \\
+T-DFDW200 & 0.98 & 0.92 & 0.38 & 1.00 & 0.98 & 0.38 & 0.98 & 0.96 & 0.51 & 1.00 & 0.77 & 0.05 & 1.00 & 0.74 & 0.02 & 0.99 & 0.78 & 0.02 & \textit{1.00} & \textit{1.00} & \textit{0.76} \\
+\bottomrule
+\end{tabular}

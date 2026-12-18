@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l @{\hspace{5pt}} rr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rrr @{\hspace{4pt}} rr @{\hspace{8pt}} rr @{\hspace{8pt}} rr@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Mask R-CNN}} & \multicolumn{3}{c}{\textbf{CMRCNN}} & \multicolumn{3}{c}{\textbf{YOLO26x-Seg}} & \multicolumn{3}{c}{\textbf{RF-DETR-Seg}} & \multicolumn{2}{c}{\textbf{SAM~3}} & \multicolumn{2}{c}{\textbf{\begin{tabular}[b]{@{}c@{}}G-DINO+\\SAM~2.1\end{tabular}}} & \multicolumn{2}{c}{\textbf{\textit{\begin{tabular}[b]{@{}c@{}}GTbox+\\SAM~2.1\end{tabular}}}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}\cmidrule(lr){13-14}\cmidrule(lr){15-16}\cmidrule(lr){17-18}
+\textbf{Dataset} & $R^2$ & $B$ & $R^2$ & $B$ & $\emptyset$ & $R^2$ & $B$ & $\emptyset$ & $R^2$ & $B$ & $\emptyset$ & $R^2$ & $B$ & $R^2$ & $B$ & $R^2$ & $B$ \\
+\midrule
+\multicolumn{18}{@{}l}{\colorbox{srcgray}{\textit{In-domain (maize)}}} \\
+IS-Train$^{\dagger}$ & 0.91 & +0.2 & 0.33 & $-$6.9 & 0 & 0.39 & +7.0 & 0 & 0.91 & $-$0.4 & 0 & 0.41 & +1.2 & 0.48 & $-$2.9 & \textit{0.81} & \textit{+2.1} \\
+IS-Valid & 0.70 & $-$1.0 & 0.41 & $-$5.5 & 0 & 0.49 & +6.6 & 0 & 0.64 & +1.0 & 0 & 0.53 & +3.7 & 0.46 & $-$0.7 & \textit{0.81} & \textit{+3.6} \\
+IS-Test-2024 & 0.72 & $-$1.7 & 0.27 & $-$7.0 & 0 & 0.47 & +6.4 & 0 & 0.76 & $-$0.4 & 0 & 0.66 & +3.1 & 0.67 & $-$2.1 & \textit{0.83} & \textit{+2.9} \\
+IS-Test-2026 & 0.45 & +0.2 & 0.35 & $-$3.5 & 0 & \cellcolor{black!8}$-$2.11 & +22.1 & 0 & 0.17 & +1.4 & 0 & 0.11 & +10.8 & 0.48 & +2.3 & \textit{0.54} & \textit{+6.7} \\
+\multicolumn{18}{@{}l}{\colorbox{heldblue}{\textit{Cross-crop}}} \\
+T-ICSHB & \cellcolor{black!8}$-$31.22 & $-$66.7 & -- & $-$77.8 & 557 & \cellcolor{black!8}$-$44.81 & $-$80.5 & 264 & \cellcolor{black!8}$-$11.15 & $-$16.1 & 533 & \cellcolor{black!8}$-$4.82 & $-$22.4 & \cellcolor{black!8}$-$6.36 & $-$12.8 & \textit{0.47} & \textit{$-$7.2} \\
+T-ICLSB & 0.53 & +3.7 & -- & -- & 59 & \cellcolor{black!8}$-$0.56 & +29.2 & 16 & \cellcolor{black!8}$-$53.86 & +69.2 & 34 & 0.56 & +8.9 & \cellcolor{black!8}$-$0.06 & +22.3 & \textit{0.75} & \textit{+13.3} \\
+T-DCSTW & \cellcolor{black!8}$-$10.03 & $-$30.4 & \cellcolor{black!8}$-$5.47 & $-$20.1 & 15 & \cellcolor{black!8}$-$12.27 & $-$28.9 & 0 & \cellcolor{black!8}$-$0.45 & +8.0 & 0 & \cellcolor{black!8}$-$2.28 & $-$1.6 & 0.21 & $-$2.3 & \textit{0.58} & \textit{$-$1.5} \\
+T-DFDW400 & \cellcolor{black!8}$-$1.21 & $-$12.9 & 0.01 & +3.1 & 0 & \cellcolor{black!8}$-$2.71 & $-$16.5 & 1 & \cellcolor{black!8}$-$1.32 & $-$5.7 & 0 & \cellcolor{black!8}$-$2.85 & +21.7 & \cellcolor{black!8}$-$0.79 & +13.4 & \textit{0.25} & \textit{+8.0} \\
+T-ICSHP & \cellcolor{black!8}$-$1.13 & $-$25.9 & \cellcolor{black!8}$-$1.89 & $-$28.9 & 88 & \cellcolor{black!8}$-$3.57 & $-$38.4 & 0 & \cellcolor{black!8}$-$0.11 & +20.3 & 1 & 0.52 & +9.0 & 0.35 & +11.1 & \textit{0.89} & \textit{+4.0} \\
+T-DSSS400 & \cellcolor{black!8}$-$0.76 & +31.4 & \cellcolor{black!8}$-$1.89 & +44.2 & 0 & \cellcolor{black!8}$-$1.61 & +39.0 & 0 & \cellcolor{black!8}$-$6.01 & +54.2 & 2 & \cellcolor{black!8}$-$5.76 & +67.8 & \cellcolor{black!8}$-$8.39 & +86.8 & \cellcolor{black!8}\textit{$-$0.39} & \textit{+32.0} \\
+T-DFDW200 & \cellcolor{black!8}$-$16.58 & +41.7 & \cellcolor{black!8}$-$40.43 & +58.7 & 8 & \cellcolor{black!8}$-$14.20 & +36.6 & 0 & \cellcolor{black!8}$-$72.51 & +86.3 & 1 & \cellcolor{black!8}$-$83.79 & +91.2 & \cellcolor{black!8}$-$74.89 & +88.2 & \cellcolor{black!8}\textit{$-$9.50} & \textit{+30.5} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or the result tables, please cite the paper."
+title: "CrossCrop: evaluation and training code"
+license: MIT
+repository-code: "https://github.com/gummi001/CrossCrop"
+url: "https://huggingface.co/datasets/Sainath001/CrossCrop"
+authors:
+  - family-names: Gummi
+    given-names: Sainath Reddy
+    affiliation: South Dakota State University
+  - family-names: Zhang
+    given-names: Hankui K.
+    affiliation: South Dakota State University
+  - family-names: Pack
+    given-names: Chulwoo
+    affiliation: South Dakota State University
+  - family-names: Solanki
+    given-names: Shyam
+    affiliation: South Dakota State University
+  - family-names: Chang
+    given-names: Young
+    affiliation: South Dakota State University; Manitoba Agriculture
+preferred-citation:
+  type: conference-paper
+  title: "CrossCrop: Domain Generalization of Stomatal Instance Segmentation for Agricultural Plant Phenotyping"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI-27"
+  year: 2027
+  authors:
+    - family-names: Gummi
+      given-names: Sainath Reddy
+    - family-names: Zhang
+      given-names: Hankui K.
+    - family-names: Pack
+      given-names: Chulwoo
+    - family-names: Solanki
+      given-names: Shyam
+    - family-names: Chang
+      given-names: Young

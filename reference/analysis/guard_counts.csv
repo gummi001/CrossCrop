@@ -1,0 +1,14 @@
+analysis,metric,policy,value
+threshold calibration,"pooled blank %, median over repeats",frozen,28.58
+threshold calibration,"pooled blank %, median over repeats",calibrated,5.47
+threshold calibration,negative median area R2,frozen,35/41
+threshold calibration,"negative median area R2, n >= 10",frozen,34/40
+threshold calibration,negative median area R2,calibrated,36/42
+threshold calibration,"negative median area R2, n >= 10",calibrated,36/42
+threshold calibration,negative median area R2,test_oracle,36/42
+threshold calibration,"negative median area R2, n >= 10",test_oracle,36/42
+scale correction,"negative target area R2, raw -> corrected",all,32/38 -> 22/38
+scale correction,"negative target area R2, raw -> corrected, n >= 10",all,31/37 -> 21/37
+scale correction,"T-DFDW200 negative corrected R2, n >= 10",all,6/6
+scale correction,GTbox-SAM2.1 T-DSSS400 corrected R2,n 32,0.84
+scale correction,GTbox-SAM2.1 T-DFDW200 corrected R2,n 43,0.63
